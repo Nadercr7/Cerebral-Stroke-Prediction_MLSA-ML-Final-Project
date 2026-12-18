@@ -1,3 +1,13 @@
+![Imbalanced classes](project-header.svg)
+
+# Imbalanced classes
+
+An educational classification project exploring class imbalance in stroke data.
+
+Start with the imbalance notebook. Review class counts and missed positive cases alongside accuracy. This coursework has no clinical validation and must not guide patient care.
+
+---
+
 This code performs stroke prediction using logistic regression and K-nearest neighbors (KNN) classifiers. Here's an explanation of each part of the code:
 
 1. **Importing Libraries**:
